@@ -19,11 +19,11 @@ Recent Activities👇
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown                   6 hrs 39 mins         ███████░░░░░░░░░░░░░░░░░░   28.47 %
-TypeScript                 3 hrs 20 mins         ███▓░░░░░░░░░░░░░░░░░░░░░   14.24 %
-Go                         2 hrs 30 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.72 %
-YAML                       1 hr 35 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.78 %
-JavaScript                 1 hr 23 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.92 %
+Markdown     6 hrs 28 mins         ████████░░░░░░░░░░░░░░░░░   31.80 %
+TypeScript   3 hrs 22 mins         ████░░░░░░░░░░░░░░░░░░░░░   16.61 %
+Go           2 hrs 33 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.61 %
+YAML         1 hr 32 mins          ██░░░░░░░░░░░░░░░░░░░░░░░   07.56 %
+Other        1 hr 28 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   07.21 %
 ```
 
 <!--END_SECTION:waka-->
